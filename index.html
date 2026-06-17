@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>RailAI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🚆 AI Railway Assistant</h1>
+
+    <div class="chat-area">
+
+        <input type="text"
+               id="user-input"
+               placeholder="Bangalore to Mysore">
+
+        <button onclick="sendMessage()">
+            Search
+        </button>
+
+    </div>
+
+    <div id="train-results"></div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
